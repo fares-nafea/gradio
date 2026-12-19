@@ -31,7 +31,7 @@ with gr.Blocks() as demo:
         trigger_warning = gr.Button(value="Trigger Warning")
         trigger_info = gr.Button(value="Trigger Info")
 
-        success_btn_2.click(success, None, None).success(lambda: "First Event Trigered", None, result).success(lambda: "Consecutive Event Triggered", None, result_2)
+        success_btn_2.click(success, None, None).success(lambda: "First Event Triggered", None, result).success(lambda: "Consecutive Event Triggered", None, result_2)
         success_event = success_btn.click(success, None, None)
         success_event.success(lambda: "Success event triggered", inputs=None, outputs=result)
         success_event.failure(lambda: "Should not be triggered", inputs=None, outputs=result_failure)
